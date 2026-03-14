@@ -1,6 +1,10 @@
 package com;
 
-public class Student {
+// Legacy placeholder: this file was an accidental Student class in package `com`.
+// Your active code uses `com.kluniversity.Student`. Keeping this placeholder
+// avoids accidental public class/name conflicts. Delete this file if you prefer.
+
+class LegacyStudent {
 
     private int studentId;
     private String name;
@@ -8,28 +12,28 @@ public class Student {
     private int year;
 
     // Constructor
-    public Student() {
+    LegacyStudent() {
         this.studentId = 1;
         this.name = "P.S.Ashish";
     }
 
     // Setter Injection
-    public void setCourse(String course) {
+    void setCourse(String course) {
         this.course = course;
     }
 
-    public void setYear(int year) {
+    void setYear(int year) {
         this.year = year;
     }
 
-    public int getStudentId() { return studentId; }
-    public String getName() { return name; }
-    public String getCourse() { return course; }
-    public int getYear() { return year; }
+    int getStudentId() { return studentId; }
+    String getName() { return name; }
+    String getCourse() { return course; }
+    int getYear() { return year; }
 
     @Override
     public String toString() {
-        return "Student [studentId=" + studentId + ", name=" + name +
+        return "LegacyStudent [studentId=" + studentId + ", name=" + name +
                ", course=" + course + ", year=" + year + "]";
     }
 }
