@@ -1,0 +1,35 @@
+package com;
+
+public class Student {
+
+    private int studentId;
+    private String name;
+    private String course;
+    private int year;
+
+    // Constructor
+    public Student() {
+        this.studentId = 1;
+        this.name = "P.S.Ashish";
+    }
+
+    // Setter Injection
+    public void setCourse(String course) {
+        this.course = course;
+    }
+
+    public void setYear(int year) {
+        this.year = year;
+    }
+
+    public int getStudentId() { return studentId; }
+    public String getName() { return name; }
+    public String getCourse() { return course; }
+    public int getYear() { return year; }
+
+    @Override
+    public String toString() {
+        return "Student [studentId=" + studentId + ", name=" + name +
+               ", course=" + course + ", year=" + year + "]";
+    }
+}
